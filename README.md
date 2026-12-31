@@ -2,6 +2,10 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+# Initial project
+
+### `npx create-react-app project-name`
+
 ## Available Scripts
 
 In the project directory, you can run:
