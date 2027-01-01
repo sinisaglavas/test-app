@@ -1,14 +1,24 @@
 import './App.css';
 import Payment from "./Components/Payment";
-import {createContext} from "react";
+import {createContext, useState} from "react";
+
+export const CurrencyContext = createContext("USD");
 
 const App = () => {
-    const currency = "USD";
 
-    const CurrencyContext = createContext("USD");
+    const [currency, setCurrency] = useState("USD");
+    const updateCurrency = () => {
+        setCurrency("EUR");
+    };
 
   return (
-      <Payment currency={currency}/>
+      <>
+          <CurrencyContext.Provider value={{currency, updateCurrency}}>
+              <Payment />
+
+              <button onClick={updateCurrency}>Change currency</button>
+          </CurrencyContext.Provider>
+      </>
       )
 }
 

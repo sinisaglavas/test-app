@@ -1,8 +1,8 @@
 import PayPal from "./PayPal";
 
-const Payment = ({currency}) => {
+const Payment = () => {
     return (
-        <PayPal currency={currency}/>
+        <PayPal />
     )
 }
 

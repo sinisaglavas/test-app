@@ -1,5 +1,10 @@
+import {useContext} from "react";
+import {CurrencyContext} from "../App";
 
-const PayPal = ({currency}) => {
+const PayPal = () => {
+
+    const currency = useContext(CurrencyContext);
+    console.log(currency);
     return (
         <p>Test</p>
     )
